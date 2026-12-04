@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.sqlite*
+*.db
+*.session-secret
+.session-secret
+work/
+.env
+.env.*
+!.env.example
+.DS_Store
+.venv/
